@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creep</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header><strong>creep</strong><button id="pause" aria-pressed="false">Ⅱ　Pausar</button></header>
+<main>
+<section>
+<canvas aria-label="Campo de luz interactivo. Mueve el cursor o arrastra el dedo.">Se requiere Canvas.</canvas>
+<div class="title"><small>01　/　ARTE INTERACTIVO</small><h1>AURA</h1></div>
+<p>Mueve el cursor o arrastra el dedo para guiar la luz.<br>Toca el campo para enviar un pulso.</p>
+</section>
+<aside>
+<h2>Campo de luz</h2>
+<small id="state" role="status">En movimiento</small>
+<fieldset><legend>Movimiento</legend>
+<button data-mode="0" aria-pressed="true">◎　Órbita</button>
+<button data-mode="1" aria-pressed="false">∿　Marea</button>
+<button data-mode="2" aria-pressed="false">✧　Floración</button>
+</fieldset>
+<label for="power">Energía <output id="level" for="power"></output></label>
+<input id="power" type="range" min="1" max="100" value="60">
+<label for="size">Expansión <output id="widthLabel" for="size"></output></label>
+<input id="size" type="range" min="40" max="120" value="90">
+<fieldset class="colors"><legend>Espectro</legend>
+<button data-hue="267" aria-label="Violeta" aria-pressed="true"></button>
+<button data-hue="190" aria-label="Glaciar" aria-pressed="false"></button>
+<button data-hue="336" aria-label="Rosa" aria-pressed="false"></button>
+</fieldset>
+<button id="pulse">✳　Emitir pulso</button>
+</aside>
+</main>
+<footer><small>RAFAEL TENESACA</small><small>720 PARTÍCULAS　 /　 CANVAS 2D</small></footer>
+</body></html>
